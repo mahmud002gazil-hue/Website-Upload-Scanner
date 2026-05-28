@@ -1,0 +1,7 @@
+upload.html
+upload.php
+file_upload.html
+vup.html
+admin/upload.php
+uploads.php
+submit.html
